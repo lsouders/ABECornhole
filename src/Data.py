@@ -203,4 +203,4 @@ class Data:
         df_ppr_avgs = df_filtered.groupby('PlayerName')[['Player PPR', 'Opponent PPR']].mean().round(2)
         df_ppr_avgs.sort_values(by=['Player PPR', 'Opponent PPR'], ascending=False).to_excel(f'{season}_ppr.xlsx')
 
-Data.get_season_ppr('Fall26')
+# Data.get_season_ppr('Fall26')
